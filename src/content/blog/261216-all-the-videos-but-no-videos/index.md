@@ -20,7 +20,7 @@ I'm starting to believe there is really nothing such as a free lunch, so pay you
 If you get it for free, well, make sure you know what they are getting in return.
 If they get your eyes and ears, I think you would rather pay money to be free. Or not.
 If what they give you is not complete, and they tell you to come back for more, then it's fair to assume they would never really give you what you need.
-Likewise, if their entire job is to make "content", expect to never receive neither clojure nor contentment.
+Likewise, if their entire job is to make "content", expect to never receive neither closure nor contentment.
 
 With free time restricted, I came to be a bit more stringent with what I take in.
 It's safe to assume recommendation algorithms are hostile these days.
